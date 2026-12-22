@@ -18,9 +18,9 @@
     },
     "homepage": "https://github.com/cmorten/zity",
     "dependencies": {
-        "body-parser": "^1.18.3",
-        "cfenv": "^1.1.0",
-        "express": "^4.16.4",
-        "nodemon": "^1.18.9"
+        "body-parser": "^1.20.9",
+        "cfenv": "^1.2.7",
+        "express": "^4.22.3",
+        "nodemon": "^3.1.14"
     }
 }
